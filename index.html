@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitCalorie - Your Personal Calorie Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>FitCalorie</h1>
+        <p>Your go-to tool for personalized calorie needs and fitness tips.</p>
+    </header>
+
+    <section id="about">
+        <h2>About FitCalorie</h2>
+        <p>Welcome to FitCalorie, a free website dedicated to helping you achieve your fitness goals. Our calorie calculator uses scientifically-backed formulas to estimate your daily calorie needs based on your age, weight, height, activity level, and goals. Whether you're looking to maintain, lose, or gain weight, we've got you covered. Remember, this is a tool for guidance—consult a doctor or nutritionist for personalized advice.</p>
+        <p>How to use: Fill in the form below with accurate details, and get instant results!</p>
+    </section>
+
+    <section id="calculator">
+        <h2>Calorie Calculator</h2>
+        <form id="calorieForm">
+            <label for="age">Age (years):</label>
+            <input type="number" id="age" required min="1" max="120">
+
+            <label for="weight">Weight (kg):</label>
+            <input type="number" id="weight" required min="1" max="500">
+
+            <label for="height">Height (cm):</label>
+            <input type="number" id="height" required min="50" max="300">
+
+            <label for="gender">Gender:</label>
+            <select id="gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <label for="activity">Activity Level:</label>
+            <select id="activity" required>
+                <option value="sedentary">Sedentary (little/no exercise)</option>
+                <option value="light">Lightly active (light exercise 1-3 days/week)</option>
+                <option value="moderate">Moderately active (moderate exercise 3-5 days/week)</option>
+                <option value="active">Very active (hard exercise 6-7 days/week)</option>
+                <option value="extra">Extra active (very hard exercise & physical job)</option>
+            </select>
+
+            <label for="goal">Goal:</label>
+            <select id="goal" required>
+                <option value="maintain">Maintain weight</option>
+                <option value="lose">Lose weight (0.5 kg/week)</option>
+                <option value="gain">Gain weight (0.5 kg/week)</option>
+            </select>
+
+            <button type="submit">Calculate</button>
+        </form>
+        <div id="result"></div>
+    </section>
+
+    <section id="fitness-tips">
+        <h2>Fitness Tips</h2>
+        <p>Fitness is about balance. Here are some quick tips to get started:</p>
+        <ul>
+            <li><strong>Stay Hydrated:</strong> Drink at least 8 glasses of water daily to support metabolism and energy levels.</li>
+            <li><strong>Balanced Diet:</strong> Focus on whole foods like fruits, veggies, lean proteins, and whole grains. Avoid processed foods.</li>
+            <li><strong>Exercise Regularly:</strong> Aim for 150 minutes of moderate cardio per week, plus strength training 2-3 times.</li>
+            <li><strong>Track Progress:</strong> Use tools like our calculator to monitor calories, but also track how you feel and measure body metrics.</li>
+            <li><strong>Rest and Recovery:</strong> Get 7-9 hours of sleep nightly and include rest days to prevent burnout.</li>
+        </ul>
+        <p>For more, explore resources from trusted sites like Mayo Clinic or WHO.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 FitCalorie. All rights reserved. Not medical advice—consult professionals.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
